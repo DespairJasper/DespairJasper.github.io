@@ -1,4 +1,40 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Hugo Chu</title><link>https://www.despairjasper.com/post/</link><description>Recent content in Posts on Hugo Chu</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>Despair-Jasper</copyright><lastBuildDate>Thu, 23 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.despairjasper.com/post/index.xml" rel="self" type="application/rss+xml"/><item><title>A "Stroll" at 4,891m: Snow Peaks, Breeze, and Trash Bags</title><link>https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/</link><pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/</guid><description>&lt;img src="https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/cover.jpg" alt="Featured image of post A "Stroll" at 4,891m: Snow Peaks, Breeze, and Trash Bags" />&lt;video controls width="100%" preload="metadata">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on Hugo Chu</title><link>https://www.despairjasper.com/post/</link><description>Recent content in Posts on Hugo Chu</description><generator>Hugo -- gohugo.io</generator><language>en</language><copyright>Despair-Jasper</copyright><lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.despairjasper.com/post/index.xml" rel="self" type="application/rss+xml"/><item><title>Scrolling Back from December</title><link>https://www.despairjasper.com/p/snow/</link><pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/p/snow/</guid><description>&lt;img src="https://www.despairjasper.com/p/snow/cover.jpg" alt="Featured image of post Scrolling Back from December" />&lt;p>Every December, someone on WeChat posts a photo of a snow-covered street with the caption “First snow of the year.” I’m always tempted to leave a comment.&lt;/p>
+&lt;p>“Which year are we filing January’s snow under, then?”&lt;/p>
+&lt;p>I usually just hit Like. If they came back with “Okay, when exactly did it snow in January?” I’d have to open WeChat and search my messages for “it’s snowing.”&lt;/p>
+&lt;p>In fact, ask me to talk you through my year, starting in January, and I’ll have checked my messages twice before I get to March.&lt;/p>
+&lt;p>This year, though, I could only scroll back as far as summer.&lt;/p>
+&lt;p>That’s when my phone fell into the sea.&lt;/p>
+&lt;p>I signed in to WeChat on my new phone, but none of my old messages came with me. The only place I could still find any of them was a Windows laptop I hardly use anymore.&lt;/p>
+&lt;p>On December 15, I was getting ready to wipe the laptop. Before I did, I used &lt;a class="link" href="https://github.com/mofan6/Moect" target="_blank" rel="noopener"
+>Moect&lt;/a> to export every WeChat conversation I could find on it as a Markdown (.md) file.&lt;/p>
+&lt;p>The earliest messages went back to November 2024. Even after that, there were gaps. Some messages had never synced to the laptop.&lt;/p>
+&lt;p>All I’d meant to do was back up my chats. But as I scrolled through the photos, I kept glancing up to see who I’d sent them to.&lt;/p>
+&lt;p>Sometimes I’ll see something, reach for my phone and know exactly who I’m going to send the picture to before I’ve even taken it.&lt;/p>
+&lt;p>With the year winding down, I got curious. Who did I text the most in January? Would I get the same list for December?&lt;/p>
+&lt;p>WeChat alone would give me a pretty skewed picture.&lt;/p>
+&lt;p>In mid-August, someone tried to sneak a look at a conversation I was having with a friend. After that, I started using iMessage a lot more.&lt;/p>
+&lt;p>So I exported my iMessage history from my Mac as Markdown, too. That one hurt a little. I scrolled back to September 29 and ran out of messages.&lt;/p>
+&lt;p>I checked the number of messages I’d exported against the total shown in iCloud. More than 8,000 messages were missing from the export.&lt;/p>
+&lt;p>So if the charts suggest we drifted apart for a while, trust your memory over my data.&lt;/p>
+&lt;p>There was also the small matter of figuring out how many people I’d been talking to.&lt;/p>
+&lt;p>Take one of my WeChat groups. Four members. I’m in there twice, once on each account. So is one of my friends.&lt;/p>
+&lt;p>With everyone present, there were two of us.&lt;/p>
+&lt;p>I had Gemini 4 Neon Extra High work out which accounts belonged to whom, mine included. It pieced the conversations back together, weeded out duplicates, indexed the lot and put everything in an archive. It also drew up the first design for the site.&lt;/p>
+&lt;p>GPT-6.3 Astra Ultra then built the site and made it interactive. I made a few little tweaks to suit my own taste. By “a few,” I mean we went through about ten rounds of revisions.&lt;/p>
+&lt;p>At this point, I can hear a few of you asking the same question.&lt;/p>
+&lt;blockquote>
+&lt;p>Hang on. Did you feed our entire chat history to an AI?&lt;/p>&lt;/blockquote>
+&lt;p>I kept the full archive on my own computer. I went through the &lt;a class="link" href="https://github.com/mofan6/Moect/blob/main/core/exporting.py" target="_blank" rel="noopener"
+>part of Moect’s source code that handles exports&lt;/a> and found no sign of it sending chat contents, WeChat databases, encryption keys or exported files to the developer’s servers or to a third-party cloud service. There’s an &lt;a class="link" href="https://github.com/mofan6/Moect/blob/main/docs/usage.md" target="_blank" rel="noopener"
+>optional setting&lt;/a> that lets it go online to fetch missing profile pictures and attachments.&lt;/p>
+&lt;p>For most of the sorting and counting, the two AI agents wrote scripts that ran on my computer. Some snippets of conversation may have gone back to the models along with the results. I personally trust Google and OpenAI to take privacy seriously. Given how I used the agents, I’d expect relatively little to have gone to the cloud, though I didn’t measure it.&lt;/p>
+&lt;p>Turns out the best memory in the house belongs to the laptop I was about to wipe.&lt;/p>
+&lt;p>So the next time one of you posts “First snow of the year,” I’ll just hit Like.&lt;/p>
+&lt;p>I’m missing a few data points myself.&lt;/p>
+&lt;hr>
+&lt;p>You’re in here too, so I’ve put the report behind a password.&lt;/p>
+&lt;p>The password is my mommy’s birthday. Two digits for the month, then two for the day. My birthday, February 14, would be &lt;code>0214&lt;/code>, for example.&lt;/p>
+&lt;p>If I told you once and it’s slipped your mind, just ask me again. If I haven’t, please don’t ask around.&lt;/p></description></item><item><title>A "Stroll" at 4,891m: Snow Peaks, Breeze, and Trash Bags</title><link>https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/</link><pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/</guid><description>&lt;img src="https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/cover.jpg" alt="Featured image of post A "Stroll" at 4,891m: Snow Peaks, Breeze, and Trash Bags" />&lt;video controls width="100%" preload="metadata">
 &lt;source src="https://www.despairjasper.com/videos/yuzhu-peak-cleanup-2026-07-23.mp4" type="video/mp4">
 Your browser does not support the video tag.
 &lt;/video>
