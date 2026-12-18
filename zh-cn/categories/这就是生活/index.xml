@@ -5,7 +5,7 @@
 &lt;p>今年往回翻，翻到暑假就到头了。&lt;/p>
 &lt;p>那会儿，我的手机掉海里了。&lt;/p>
 &lt;p>换了新手机，微信是登上去了，以前的聊天记录一条也没跟过来。想往暑假以前翻，就只剩下那台我已经不怎么用的 Windows 笔记本了。好在上面还存着一部分。&lt;/p>
-&lt;p>12 月 15 日，我准备把笔记本里的数据全清掉。动手之前，先用 &lt;a class="link" href="https://github.com/mofan6/Moect" target="_blank" rel="noopener"
+&lt;p>12 月 15 日，我准备把 Windows 笔记本里的数据全清掉。动手之前，先用 &lt;a class="link" href="https://github.com/mofan6/Moect" target="_blank" rel="noopener"
 >Moect&lt;/a> 把里面能找到的微信聊天记录全导成了 Markdown（.md）文件。&lt;/p>
 &lt;p>导完才发现，往前翻，最早也只能翻到 2024 年 11 月。即便是这之后的消息，也有一些只留在了手机上，没同步到电脑。&lt;/p>
 &lt;p>本来只想留个备份，结果越翻越起劲。每看到一张随手拍的照片，我都忍不住往上瞄一眼，当时发给谁了？&lt;/p>
@@ -17,7 +17,7 @@
 &lt;p>我把导出的消息条数和 iCloud 里显示的总数对了一下，少了八千多条。&lt;/p>
 &lt;p>所以，万一报告显示咱俩有阵子突然生分了，请优先相信自己的记忆。&lt;/p>
 &lt;p>接下来还得弄清楚一件事。我到底在跟几个人聊天？&lt;/p>
-&lt;p>譬如，我微信里有个四人群。我的大号、我的小号，再加上其中一位朋友的大号和小号。&lt;/p>
+&lt;p>譬如，我微信里有个四人群。我的大号、我的小号，再加上一位朋友的大号和小号。&lt;/p>
 &lt;p>人到齐了，一共两位。&lt;/p>
 &lt;p>我先让 Gemini 4 Neon Extra High 把我和朋友们各自的大小号一一对上，把散在不同账号里的对话合到一处，去重，建索引，归档。第一版页面也是它设计的。&lt;/p>
 &lt;p>接着，GPT-6.3 Astra Ultra 把页面和交互做了出来。我呢，也往里掺了点自己的 taste。至于这“一点”究竟有多少，前前后后改了差不多十轮吧。&lt;/p>
@@ -34,7 +34,7 @@
 &lt;hr>
 &lt;p>这份报告里也有你们的事，我就设了个密码。&lt;/p>
 &lt;p>密码是我 mommy 的生日，月份和日期各写两位。拿我的生日举个例子，2 月 14 日就填 &lt;code>0214&lt;/code>。&lt;/p>
-&lt;p>以前听我说过，一时想不起来了，直接问我就行。如果我没提过，就不用特意找别人打听了。&lt;/p></description></item><item><title>我们决定去跑一场跑马拉松</title><link>https://www.despairjasper.com/zh-cn/p/%E6%88%91%E4%BB%AC%E5%86%B3%E5%AE%9A%E5%8E%BB%E8%B7%91%E4%B8%80%E5%9C%BA%E8%B7%91%E9%A9%AC%E6%8B%89%E6%9D%BE/</link><pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/zh-cn/p/%E6%88%91%E4%BB%AC%E5%86%B3%E5%AE%9A%E5%8E%BB%E8%B7%91%E4%B8%80%E5%9C%BA%E8%B7%91%E9%A9%AC%E6%8B%89%E6%9D%BE/</guid><description>&lt;img src="https://www.despairjasper.com/p/we-choose-to-run-a-marathon/cover.jpg" alt="Featured image of post 我们决定去跑一场跑马拉松" />&lt;p>我的各个器官、肌肉，以及疲惫的神经网络们：&lt;/p>
+&lt;p>至于我 mommy 的生日，要是以前听我说过，一时想不起来了，直接问我就行。如果我没提过，就不用特意找别人打听了。&lt;/p></description></item><item><title>我们决定去跑一场跑马拉松</title><link>https://www.despairjasper.com/zh-cn/p/%E6%88%91%E4%BB%AC%E5%86%B3%E5%AE%9A%E5%8E%BB%E8%B7%91%E4%B8%80%E5%9C%BA%E8%B7%91%E9%A9%AC%E6%8B%89%E6%9D%BE/</link><pubDate>Thu, 09 Apr 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/zh-cn/p/%E6%88%91%E4%BB%AC%E5%86%B3%E5%AE%9A%E5%8E%BB%E8%B7%91%E4%B8%80%E5%9C%BA%E8%B7%91%E9%A9%AC%E6%8B%89%E6%9D%BE/</guid><description>&lt;img src="https://www.despairjasper.com/p/we-choose-to-run-a-marathon/cover.jpg" alt="Featured image of post 我们决定去跑一场跑马拉松" />&lt;p>我的各个器官、肌肉，以及疲惫的神经网络们：&lt;/p>
 &lt;p>今天，我们在这样一个极其关键的转折点集结。&lt;/p>
 &lt;p>过去两年里，我们将自己禁锢在书桌前，把精力全都倾注在了经济学课程、数据处理和繁重的研究上。虽然我们的头脑在不断充实，但我们的物理躯壳却付出了沉重的代价。我们变得久坐不动，任由天然的生命力在学术内耗的荧光屏前一点点流失。&lt;/p>
 &lt;p>但我们必须记起自己是谁。这是我们的躯体——这具身体曾经在山野和道路上充满生机，我们曾是狂热的跑者、坚韧的骑行客和重装徒步者。是时候唤醒那沉睡的力量了。&lt;/p>

@@ -5,7 +5,7 @@
 &lt;p>今年往回翻，翻到暑假就到头了。&lt;/p>
 &lt;p>那会儿，我的手机掉海里了。&lt;/p>
 &lt;p>换了新手机，微信是登上去了，以前的聊天记录一条也没跟过来。想往暑假以前翻，就只剩下那台我已经不怎么用的 Windows 笔记本了。好在上面还存着一部分。&lt;/p>
-&lt;p>12 月 15 日，我准备把笔记本里的数据全清掉。动手之前，先用 &lt;a class="link" href="https://github.com/mofan6/Moect" target="_blank" rel="noopener"
+&lt;p>12 月 15 日，我准备把 Windows 笔记本里的数据全清掉。动手之前，先用 &lt;a class="link" href="https://github.com/mofan6/Moect" target="_blank" rel="noopener"
 >Moect&lt;/a> 把里面能找到的微信聊天记录全导成了 Markdown（.md）文件。&lt;/p>
 &lt;p>导完才发现，往前翻，最早也只能翻到 2024 年 11 月。即便是这之后的消息，也有一些只留在了手机上，没同步到电脑。&lt;/p>
 &lt;p>本来只想留个备份，结果越翻越起劲。每看到一张随手拍的照片，我都忍不住往上瞄一眼，当时发给谁了？&lt;/p>
@@ -17,7 +17,7 @@
 &lt;p>我把导出的消息条数和 iCloud 里显示的总数对了一下，少了八千多条。&lt;/p>
 &lt;p>所以，万一报告显示咱俩有阵子突然生分了，请优先相信自己的记忆。&lt;/p>
 &lt;p>接下来还得弄清楚一件事。我到底在跟几个人聊天？&lt;/p>
-&lt;p>譬如，我微信里有个四人群。我的大号、我的小号，再加上其中一位朋友的大号和小号。&lt;/p>
+&lt;p>譬如，我微信里有个四人群。我的大号、我的小号，再加上一位朋友的大号和小号。&lt;/p>
 &lt;p>人到齐了，一共两位。&lt;/p>
 &lt;p>我先让 Gemini 4 Neon Extra High 把我和朋友们各自的大小号一一对上，把散在不同账号里的对话合到一处，去重，建索引，归档。第一版页面也是它设计的。&lt;/p>
 &lt;p>接着，GPT-6.3 Astra Ultra 把页面和交互做了出来。我呢，也往里掺了点自己的 taste。至于这“一点”究竟有多少，前前后后改了差不多十轮吧。&lt;/p>
@@ -34,7 +34,7 @@
 &lt;hr>
 &lt;p>这份报告里也有你们的事，我就设了个密码。&lt;/p>
 &lt;p>密码是我 mommy 的生日，月份和日期各写两位。拿我的生日举个例子，2 月 14 日就填 &lt;code>0214&lt;/code>。&lt;/p>
-&lt;p>以前听我说过，一时想不起来了，直接问我就行。如果我没提过，就不用特意找别人打听了。&lt;/p></description></item><item><title>4891米的“散步”：雪山、微风与编织袋</title><link>https://www.despairjasper.com/zh-cn/p/4891%E7%B1%B3%E7%9A%84%E6%95%A3%E6%AD%A5%E9%9B%AA%E5%B1%B1%E5%BE%AE%E9%A3%8E%E4%B8%8E%E7%BC%96%E7%BB%87%E8%A2%8B/</link><pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/zh-cn/p/4891%E7%B1%B3%E7%9A%84%E6%95%A3%E6%AD%A5%E9%9B%AA%E5%B1%B1%E5%BE%AE%E9%A3%8E%E4%B8%8E%E7%BC%96%E7%BB%87%E8%A2%8B/</guid><description>&lt;img src="https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/cover.jpg" alt="Featured image of post 4891米的“散步”：雪山、微风与编织袋" />&lt;video controls width="100%" preload="metadata">
+&lt;p>至于我 mommy 的生日，要是以前听我说过，一时想不起来了，直接问我就行。如果我没提过，就不用特意找别人打听了。&lt;/p></description></item><item><title>4891米的“散步”：雪山、微风与编织袋</title><link>https://www.despairjasper.com/zh-cn/p/4891%E7%B1%B3%E7%9A%84%E6%95%A3%E6%AD%A5%E9%9B%AA%E5%B1%B1%E5%BE%AE%E9%A3%8E%E4%B8%8E%E7%BC%96%E7%BB%87%E8%A2%8B/</link><pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/zh-cn/p/4891%E7%B1%B3%E7%9A%84%E6%95%A3%E6%AD%A5%E9%9B%AA%E5%B1%B1%E5%BE%AE%E9%A3%8E%E4%B8%8E%E7%BC%96%E7%BB%87%E8%A2%8B/</guid><description>&lt;img src="https://www.despairjasper.com/p/a-stroll-at-4891m-snow-peaks-breeze-and-trash-bags/cover.jpg" alt="Featured image of post 4891米的“散步”：雪山、微风与编织袋" />&lt;video controls width="100%" preload="metadata">
 &lt;source src="https://www.despairjasper.com/videos/yuzhu-peak-cleanup-2026-07-23.mp4" type="video/mp4">
 您的浏览器不支持视频播放。
 &lt;/video>

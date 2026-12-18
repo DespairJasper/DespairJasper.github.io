@@ -5,7 +5,7 @@
 &lt;p>今年往回翻，翻到暑假就到头了。&lt;/p>
 &lt;p>那会儿，我的手机掉海里了。&lt;/p>
 &lt;p>换了新手机，微信是登上去了，以前的聊天记录一条也没跟过来。想往暑假以前翻，就只剩下那台我已经不怎么用的 Windows 笔记本了。好在上面还存着一部分。&lt;/p>
-&lt;p>12 月 15 日，我准备把笔记本里的数据全清掉。动手之前，先用 &lt;a class="link" href="https://github.com/mofan6/Moect" target="_blank" rel="noopener"
+&lt;p>12 月 15 日，我准备把 Windows 笔记本里的数据全清掉。动手之前，先用 &lt;a class="link" href="https://github.com/mofan6/Moect" target="_blank" rel="noopener"
 >Moect&lt;/a> 把里面能找到的微信聊天记录全导成了 Markdown（.md）文件。&lt;/p>
 &lt;p>导完才发现，往前翻，最早也只能翻到 2024 年 11 月。即便是这之后的消息，也有一些只留在了手机上，没同步到电脑。&lt;/p>
 &lt;p>本来只想留个备份，结果越翻越起劲。每看到一张随手拍的照片，我都忍不住往上瞄一眼，当时发给谁了？&lt;/p>
@@ -17,7 +17,7 @@
 &lt;p>我把导出的消息条数和 iCloud 里显示的总数对了一下，少了八千多条。&lt;/p>
 &lt;p>所以，万一报告显示咱俩有阵子突然生分了，请优先相信自己的记忆。&lt;/p>
 &lt;p>接下来还得弄清楚一件事。我到底在跟几个人聊天？&lt;/p>
-&lt;p>譬如，我微信里有个四人群。我的大号、我的小号，再加上其中一位朋友的大号和小号。&lt;/p>
+&lt;p>譬如，我微信里有个四人群。我的大号、我的小号，再加上一位朋友的大号和小号。&lt;/p>
 &lt;p>人到齐了，一共两位。&lt;/p>
 &lt;p>我先让 Gemini 4 Neon Extra High 把我和朋友们各自的大小号一一对上，把散在不同账号里的对话合到一处，去重，建索引，归档。第一版页面也是它设计的。&lt;/p>
 &lt;p>接着，GPT-6.3 Astra Ultra 把页面和交互做了出来。我呢，也往里掺了点自己的 taste。至于这“一点”究竟有多少，前前后后改了差不多十轮吧。&lt;/p>
@@ -34,7 +34,7 @@
 &lt;hr>
 &lt;p>这份报告里也有你们的事，我就设了个密码。&lt;/p>
 &lt;p>密码是我 mommy 的生日，月份和日期各写两位。拿我的生日举个例子，2 月 14 日就填 &lt;code>0214&lt;/code>。&lt;/p>
-&lt;p>以前听我说过，一时想不起来了，直接问我就行。如果我没提过，就不用特意找别人打听了。&lt;/p></description></item><item><title>致永远年轻的你</title><link>https://www.despairjasper.com/zh-cn/to-you-forever-young/</link><pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/zh-cn/to-you-forever-young/</guid><description>&lt;p>我们正活在一个前所未有的时代。AI 对生活、工作和知识生产的冲击才刚刚开始。过去要花几个月才能做出的东西，如今一个人借助合适的工具就能动手。能做的事突然多了，先想清楚自己究竟想做什么，反而更重要。&lt;/p>
+&lt;p>至于我 mommy 的生日，要是以前听我说过，一时想不起来了，直接问我就行。如果我没提过，就不用特意找别人打听了。&lt;/p></description></item><item><title>致永远年轻的你</title><link>https://www.despairjasper.com/zh-cn/to-you-forever-young/</link><pubDate>Sun, 20 Sep 2026 00:00:00 +0000</pubDate><guid>https://www.despairjasper.com/zh-cn/to-you-forever-young/</guid><description>&lt;p>我们正活在一个前所未有的时代。AI 对生活、工作和知识生产的冲击才刚刚开始。过去要花几个月才能做出的东西，如今一个人借助合适的工具就能动手。能做的事突然多了，先想清楚自己究竟想做什么，反而更重要。&lt;/p>
 &lt;p>说到工具，我会推荐每个人用 MacBook 做日常主力机。至少在我自己的 AI 工作流里，macOS 和 M 系列芯片的组合至今无可撼动。Codex、Claude Code、Google Antigravity 这样的 agent 也值得真正上手，而不只是看别人演示。先从能免费用的部分入手；真要花钱，我愿意为更强的模型和充足的使用额度付费。在我的工作里，这些工具带来的效率提升近乎指数级。现阶段，与其折腾本地部署，我更愿意直接用闭源厂商持续更新的模型服务，省钱，也省时间。&lt;/p>
 &lt;p>工具越强，越要自己决定把注意力放在哪里。无论你学什么、读到什么学历，我都建议你读一遍 &lt;a class="link" href="https://www.despairjasper.com/reading/attention-is-all-you-need.pdf" >《Attention Is All You Need》&lt;/a>。不必先成为 AI 研究者才能从中受益。那篇论文里关于注意力分配的直觉，常让我想到其他领域的问题：面对有限资源，究竟该看见什么、忽略什么？我也尽量自己选择信息入口：看 GitHub，用美区 Apple ID 听 Apple Podcasts，也看 X、YouTube、哔哩哔哩和小红书。别只等着别人把世界筛选好，再递到你眼前。&lt;/p>
 &lt;p>短视频出现以后，专注力越来越稀缺，论文的标题听起来也有了另一层意思。&lt;strong>我不认为 AI 会让人与人的差距普遍缩小：在同一领域内，它可能缩小同一层次的人在工具和执行上的差距，却会拉大不同层次之间的距离。&lt;/strong> 真正有品味的人，能借它把天马行空的想法做出来。我也只是其中一个小小的例子。&lt;strong>AI 能帮你把事做快，却不能替你判断什么事值得做。&lt;/strong> 想在一个领域里更进一步，先把品味练上去。它确实看天赋，也能靠读好作品、反复动手、听得进批评，慢慢养出来。&lt;/p>
